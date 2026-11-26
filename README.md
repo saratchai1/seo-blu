@@ -1,6 +1,15 @@
-# Blu Green Token (`blufinance.co`) — SEO-First Next.js Prototype & Live Audit
+# Blu Green Token (`blufinance.co`) — DITTO & Siam TC Mangrove Blue Carbon Token
 
-โปรโตไทป์เว็บไซต์ Next.js (App Router + TypeScript + Tailwind CSS v4) แบบสองภาษา (**TH / EN**) สำหรับโครงการ **Blu Green Token (BLU)** พร้อมรายงานผลตรวจ **Technical SEO Audit** ของเว็บไซต์จริง (`https://blufinance.co`) เพื่อเปรียบเทียบและแก้ไขปัญหาเชิงโครงสร้างทั้งหมด
+โปรโตไทป์เว็บไซต์ Next.js (App Router + TypeScript + Tailwind CSS v4) แบบสองภาษา (**TH / EN**) สำหรับโครงการ **Blu Green Token (BLU)** โดยกลุ่ม **DITTO (บริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน))** และ **บริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC)** พร้อมรายงานผลตรวจ **Technical SEO Audit** ของเว็บไซต์จริง (`https://blufinance.co`)
+
+## Live Website (GitHub Pages)
+
+- **หน้าหลักภาษาไทย (TH):** https://saratchai1.github.io/seo-blu/ — *Blu Green Token โดย DITTO | โทเคนคาร์บอนเครดิตป่าชายเลน (Blue Carbon Token)*
+- **หน้าหลักภาษาอังกฤษ (EN):** https://saratchai1.github.io/seo-blu/en/ — *Blu Green Token by DITTO | Thailand Mangrove Carbon Credit Token*
+- **DITTO ป่าชายเลน Token Carbon Credit (17,531.04 ไร่):** https://saratchai1.github.io/seo-blu/articles/ditto-mangrove-token-carbon-credit-thailand/
+- **บทความเสาหลัก Blue Carbon คืออะไร:** https://saratchai1.github.io/seo-blu/articles/what-is-blue-carbon-mangrove-carbon-credit/
+- **คำถามที่พบบ่อย (FAQ):** https://saratchai1.github.io/seo-blu/faq/
+- **XML Sitemap:** https://saratchai1.github.io/seo-blu/sitemap.xml
 
 ## เอกสารอ้างอิงและรายงานสำคัญ
 
