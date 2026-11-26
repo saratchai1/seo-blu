@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <rect width="800" height="320" rx="20" fill="#ffffff" stroke="#cbd5e1" />
+  <text x="36" y="46" font-family="system-ui, sans-serif" font-size="19" font-weight="800" fill="#0f172a">T-VER Mangrove Carbon Credit &amp; MRV Verification Flow</text>
+  <text x="36" y="68" font-family="system-ui, sans-serif" font-size="13" fill="#475569">Measurement, Reporting, and Verification pipeline for Blue Carbon Credit issuance</text>
+
+  <!-- 4 Steps -->
+  <rect x="36" y="102" width="162" height="176" rx="14" fill="#f0fdf4" stroke="#86efac" />
+  <circle cx="64" cy="132" r="14" fill="#059669" />
+  <text x="60" y="137" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#ffffff">1</text>
+  <text x="52" y="170" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#065f46">Site &amp; Baseline</text>
+  <text x="52" y="194" font-family="system-ui, sans-serif" font-size="12" fill="#047857">17,531.04 rai</text>
+  <text x="52" y="212" font-family="system-ui, sans-serif" font-size="12" fill="#047857">mangrove plots &amp;</text>
+  <text x="52" y="230" font-family="system-ui, sans-serif" font-size="12" fill="#047857">T-VER registration</text>
+
+  <path d="M204 190 L220 190" stroke="#0284c7" stroke-width="3" stroke-linecap="round" />
+
+  <rect x="226" y="102" width="162" height="176" rx="14" fill="#eff6ff" stroke="#93c5fd" />
+  <circle cx="254" cy="132" r="14" fill="#0284c7" />
+  <text x="250" y="137" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#ffffff">2</text>
+  <text x="242" y="170" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0c4a6e">Measurement (M)</text>
+  <text x="242" y="194" font-family="system-ui, sans-serif" font-size="12" fill="#0369a1">Biomass, DBH,</text>
+  <text x="242" y="212" font-family="system-ui, sans-serif" font-size="12" fill="#0369a1">soil carbon core &amp;</text>
+  <text x="242" y="230" font-family="system-ui, sans-serif" font-size="12" fill="#0369a1">telematics/GIS</text>
+
+  <path d="M394 190 L410 190" stroke="#0284c7" stroke-width="3" stroke-linecap="round" />
+
+  <rect x="416" y="102" width="162" height="176" rx="14" fill="#eff6ff" stroke="#93c5fd" />
+  <circle cx="444" cy="132" r="14" fill="#0284c7" />
+  <text x="440" y="137" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#ffffff">3</text>
+  <text x="432" y="170" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0c4a6e">Reporting (R)</text>
+  <text x="432" y="194" font-family="system-ui, sans-serif" font-size="12" fill="#0369a1">Monitoring report</text>
+  <text x="432" y="212" font-family="system-ui, sans-serif" font-size="12" fill="#0369a1">on net CO2e</text>
+  <text x="432" y="230" font-family="system-ui, sans-serif" font-size="12" fill="#0369a1">sequestration</text>
+
+  <path d="M584 190 L600 190" stroke="#0284c7" stroke-width="3" stroke-linecap="round" />
+
+  <rect x="606" y="102" width="158" height="176" rx="14" fill="#0f172a" />
+  <circle cx="634" cy="132" r="14" fill="#10b981" />
+  <text x="630" y="137" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#ffffff">4</text>
+  <text x="622" y="170" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Verification (V)</text>
+  <text x="622" y="194" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">VVB audit &amp;</text>
+  <text x="622" y="212" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">TGO issuance</text>
+  <text x="622" y="230" font-family="system-ui, sans-serif" font-size="12" fill="#7dd3fc">Years 5–7 Revenue</text>
+</svg>

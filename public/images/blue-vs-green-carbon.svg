@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" fill="none">
+  <rect width="800" height="420" rx="20" fill="#f8fafc" stroke="#e2e8f0" />
+  <text x="40" y="48" font-family="system-ui, sans-serif" font-size="20" font-weight="800" fill="#0f172a">Blue Carbon vs. Green Carbon: Soil Carbon Storage Density</text>
+  <text x="40" y="72" font-family="system-ui, sans-serif" font-size="13" fill="#475569">Coastal mangrove sediments lock carbon anaerobically for centuries to millennia</text>
+
+  <!-- Green Carbon Card -->
+  <rect x="40" y="102" width="340" height="276" rx="16" fill="#ecfdf5" stroke="#a7f3d0" />
+  <text x="64" y="138" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#065f46">Green Carbon (Terrestrial Forest)</text>
+  <rect x="64" y="162" width="290" height="30" rx="8" fill="#d1fae5" />
+  <rect x="64" y="162" width="175" height="30" rx="8" fill="#10b981" />
+  <text x="64" y="214" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#064e3b">Aboveground Biomass (Primary)</text>
+  <rect x="64" y="232" width="290" height="30" rx="8" fill="#d1fae5" />
+  <rect x="64" y="232" width="75" height="30" rx="8" fill="#059669" />
+  <text x="64" y="284" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#064e3b">Soil Carbon Layer (Moderate)</text>
+  <text x="64" y="324" font-family="system-ui, sans-serif" font-size="12" fill="#047857">• Oxygen-rich soil accelerates decomposition</text>
+  <text x="64" y="346" font-family="system-ui, sans-serif" font-size="12" fill="#047857">• Carbon stored mostly in trunks &amp; leaves</text>
+
+  <!-- Blue Carbon Card -->
+  <rect x="420" y="102" width="340" height="276" rx="16" fill="#eff6ff" stroke="#7dd3fc" stroke-width="2" />
+  <text x="444" y="138" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#0c4a6e">Blue Carbon (Mangroves &amp; Coastal)</text>
+  <rect x="444" y="162" width="290" height="30" rx="8" fill="#dbeafe" />
+  <rect x="444" y="162" width="130" height="30" rx="8" fill="#0ea5e9" />
+  <text x="444" y="214" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0c4a6e">Aboveground Mangrove Canopy &amp; Roots</text>
+  <rect x="444" y="232" width="290" height="30" rx="8" fill="#dbeafe" />
+  <rect x="444" y="232" width="278" height="30" rx="8" fill="#0369a1" />
+  <text x="444" y="284" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0c4a6e">Deep Anaerobic Soil Pool (3–5x Higher)</text>
+  <text x="444" y="324" font-family="system-ui, sans-serif" font-size="12" fill="#0369a1">• Waterlogged tidal mud slows decay</text>
+  <text x="444" y="346" font-family="system-ui, sans-serif" font-size="12" fill="#0369a1">• Long-term carbon sink across coastal zones</text>
+</svg>

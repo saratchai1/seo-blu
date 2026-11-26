@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" fill="none">
+  <rect width="800" height="340" rx="20" fill="#0f172a" />
+  <text x="40" y="48" font-family="system-ui, sans-serif" font-size="20" font-weight="800" fill="#ffffff">Blu Green Token (BLU) · TKX Chain Architecture</text>
+  <text x="40" y="72" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">SEC Thailand Regulated Investment Token · THB 480M · 400M BLU · 7-Year Term</text>
+
+  <rect x="40" y="104" width="224" height="194" rx="14" fill="#1e293b" stroke="#334155" />
+  <text x="60" y="136" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#38bdf8">TOKEN ECONOMICS</text>
+  <text x="60" y="170" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#ffffff">480M THB</text>
+  <text x="60" y="196" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">400,000,000 BLU Tokens</text>
+  <text x="60" y="220" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Smart Contract: TKX Chain</text>
+  <text x="60" y="244" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Project Term: 7 Years</text>
+
+  <rect x="288" y="104" width="224" height="194" rx="14" fill="#1e293b" stroke="#334155" />
+  <text x="308" y="136" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#34d399">UNDERLYING ASSET</text>
+  <text x="308" y="170" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#ffffff">17,531.04 Rai</text>
+  <text x="308" y="196" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Mangrove Reforestation</text>
+  <text x="308" y="220" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Blue Carbon Credit Sink</text>
+  <text x="308" y="244" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Issuer: Siam TC</text>
+
+  <rect x="536" y="104" width="224" height="194" rx="14" fill="#1e293b" stroke="#0284c7" />
+  <text x="556" y="136" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">RETURN &amp; PROTECTION</text>
+  <text x="556" y="170" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Years 5–7</text>
+  <text x="556" y="196" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Net Carbon Credit Sales</text>
+  <text x="556" y="220" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Fallback: 3.00% p.a.</text>
+  <text x="556" y="244" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">+ Principal Proportion</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#f0fdf4" />
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="300" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22" />
+      <stop offset="45%" stop-color="#0369a1" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.92" />
+    </linearGradient>
+    <linearGradient id="canopy" x1="150" y1="60" x2="650" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="24" fill="url(#sky)" />
+  <circle cx="670" cy="92" r="44" fill="#fde68a" fill-opacity="0.85" />
+  <rect y="295" width="800" height="225" rx="0" fill="url(#water)" />
+  <path d="M0 302 Q100 288 200 302 T400 302 T600 302 T800 302" stroke="#38bdf8" stroke-width="3" fill="none" />
+  <!-- Mangrove trees & prop roots -->
+  <g stroke="#78350f" stroke-width="6" stroke-linecap="round">
+    <path d="M230 215 L230 345" />
+    <path d="M230 270 Q190 315 170 370" />
+    <path d="M230 270 Q265 315 290 370" />
+    <path d="M230 295 Q205 335 198 380" />
+    <path d="M405 185 L405 355" />
+    <path d="M405 255 Q350 310 330 385" />
+    <path d="M405 255 Q460 310 480 385" />
+    <path d="M405 280 Q380 335 372 395" />
+    <path d="M405 280 Q430 335 438 395" />
+    <path d="M585 210 L585 350" />
+    <path d="M585 268 Q545 315 530 375" />
+    <path d="M585 268 Q625 315 645 375" />
+  </g>
+  <ellipse cx="230" cy="185" rx="95" ry="62" fill="url(#canopy)" />
+  <ellipse cx="405" cy="145" rx="125" ry="78" fill="#047857" />
+  <ellipse cx="425" cy="155" rx="95" ry="56" fill="url(#canopy)" />
+  <ellipse cx="585" cy="185" rx="96" ry="60" fill="#059669" />
+  <!-- Carbon sediment dots -->
+  <g fill="#38bdf8" fill-opacity="0.7">
+    <circle cx="195" cy="410" r="6" />
+    <circle cx="240" cy="435" r="8" />
+    <circle cx="355" cy="422" r="7" />
+    <circle cx="405" cy="445" r="9" />
+    <circle cx="465" cy="418" r="6" />
+    <circle cx="570" cy="432" r="8" />
+    <circle cx="620" cy="408" r="6" />
+  </g>
+  <!-- Info badges -->
+  <rect x="44" y="40" width="256" height="66" rx="14" fill="#ffffff" fill-opacity="0.92" stroke="#bae6fd" />
+  <text x="64" y="68" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0369a1">REFERENCE MANGROVE AREA</text>
+  <text x="64" y="92" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#0f172a">17,531.04 Rai</text>
+
+  <rect x="468" y="392" width="292" height="86" rx="14" fill="#0f172a" fill-opacity="0.82" stroke="#38bdf8" stroke-opacity="0.5" />
+  <text x="488" y="421" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#7dd3fc">BLUE CARBON SINK</text>
+  <text x="488" y="446" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">3–5x Higher Soil Carbon</text>
+  <text x="488" y="466" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">Than Terrestrial Tropical Forests</text>
+</svg>
