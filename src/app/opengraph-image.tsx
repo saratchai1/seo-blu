@@ -1,5 +1,6 @@
 import { ImageResponse } from "next/og";
 
+export const dynamic = "force-static";
 export const alt = "Blu Green Token (BLU) — Mangrove Blue Carbon Investment Token Thailand";
 export const size = {
   width: 1200,

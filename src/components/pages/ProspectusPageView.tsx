@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, FileCheck2 } from "lucide-react";
-import { BRAND, Locale, localizePath } from "@/lib/site-config";
+import { BRAND, Locale, assetPath, localizePath } from "@/lib/site-config";
 import { SecDisclaimerBanner } from "@/components/SecDisclaimerBanner";
 
 interface ProspectusPageViewProps {
@@ -80,7 +80,7 @@ export function ProspectusPageView({ locale }: ProspectusPageViewProps) {
       <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 p-4">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/tkx-tokenomics.svg"
+          src={assetPath("/images/tkx-tokenomics.svg")}
           alt={
             isTh
               ? "แผนภาพโครงสร้างโทเคน Blu Green Token 480 ล้านบาท 400 ล้านโทเคน บน TKX Chain"

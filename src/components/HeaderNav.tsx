@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Globe, Menu, X } from "lucide-react";
-import { Locale, NAV_ITEMS, getSwitchLocalePath } from "@/lib/site-config";
+import { Locale, NAV_ITEMS, assetPath, getSwitchLocalePath } from "@/lib/site-config";
 
 interface HeaderNavProps {
   locale: Locale;
@@ -22,7 +22,7 @@ export function HeaderNav({ locale }: HeaderNavProps) {
         <Link href={locale === "th" ? "/" : "/en"} className="flex items-center gap-2 shrink-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/blu-logo.svg"
+            src={assetPath("/images/blu-logo.svg")}
             alt="Blu Green Token (BLU) — Blue Carbon Mangrove Investment Token Logo"
             width={180}
             height={44}

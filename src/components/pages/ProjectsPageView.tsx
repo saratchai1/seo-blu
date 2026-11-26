@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, MapPin, ShieldCheck, Trees } from "lucide-react";
-import { BRAND, Locale, localizePath } from "@/lib/site-config";
+import { BRAND, Locale, assetPath, localizePath } from "@/lib/site-config";
 import { SecDisclaimerBanner } from "@/components/SecDisclaimerBanner";
 
 interface ProjectsPageViewProps {
@@ -29,7 +29,7 @@ export function ProjectsPageView({ locale }: ProjectsPageViewProps) {
       <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/mangrove-ecosystem-hero.svg"
+          src={assetPath("/images/mangrove-ecosystem-hero.svg")}
           alt={
             isTh
               ? "พื้นที่โครงการฟื้นฟูป่าชายเลนอ้างอิง 17,531.04 ไร่ แหล่งสร้าง Blue Carbon Credit ของ Blu Green Token"

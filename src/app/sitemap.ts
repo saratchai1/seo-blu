@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { ARTICLES } from "@/data/articles";
 import { NAV_ITEMS, SITE_URL, localizePath } from "@/lib/site-config";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date("2026-11-27T00:00:00.000Z");
 

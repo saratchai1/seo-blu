@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Calendar, ChevronRight, Clock, User } from "lucide-react";
 import { ArticleRecord, getRelatedArticles } from "@/data/articles";
-import { Locale, localizePath } from "@/lib/site-config";
+import { Locale, assetPath, localizePath } from "@/lib/site-config";
 import { TableOfContents } from "@/components/TableOfContents";
 import { AuthorBio } from "@/components/AuthorBio";
 import { RelatedArticles } from "@/components/RelatedArticles";
@@ -70,7 +70,7 @@ export function ArticleDetailView({ locale, article }: ArticleDetailViewProps) {
         <figure className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={article.heroImage}
+            src={assetPath(article.heroImage)}
             alt={item.heroImageAlt}
             width={800}
             height={520}
@@ -111,7 +111,7 @@ export function ArticleDetailView({ locale, article }: ArticleDetailViewProps) {
               <figure className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={sec.image.src}
+                  src={assetPath(sec.image.src)}
                   alt={sec.image.alt}
                   width={800}
                   height={420}

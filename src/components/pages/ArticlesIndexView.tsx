@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, Sparkles } from "lucide-react";
 import { ARTICLES } from "@/data/articles";
-import { Locale, localizePath } from "@/lib/site-config";
+import { Locale, assetPath, localizePath } from "@/lib/site-config";
 import { SecDisclaimerBanner } from "@/components/SecDisclaimerBanner";
 
 interface ArticlesIndexViewProps {
@@ -39,7 +39,7 @@ export function ArticlesIndexView({ locale }: ArticlesIndexViewProps) {
           <div className="lg:col-span-5">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={pillar.heroImage}
+              src={assetPath(pillar.heroImage)}
               alt={pillarItem.heroImageAlt}
               width={800}
               height={520}
@@ -91,7 +91,7 @@ export function ArticlesIndexView({ locale }: ArticlesIndexViewProps) {
                 <div>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src={article.heroImage}
+                    src={assetPath(article.heroImage)}
                     alt={item.heroImageAlt}
                     width={800}
                     height={340}

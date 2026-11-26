@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, FileText, Leaf, ShieldCheck, Trees } from "lucide-react";
 import { ARTICLES } from "@/data/articles";
-import { BRAND, Locale, localizePath } from "@/lib/site-config";
+import { BRAND, Locale, assetPath, localizePath } from "@/lib/site-config";
 import { SecDisclaimerBanner } from "@/components/SecDisclaimerBanner";
 
 interface HomePageViewProps {
@@ -72,7 +72,7 @@ export function HomePageView({ locale }: HomePageViewProps) {
           <div className="lg:col-span-5">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/mangrove-ecosystem-hero.svg"
+              src={assetPath("/images/mangrove-ecosystem-hero.svg")}
               alt={
                 isTh
                   ? "ระบบนิเวศป่าชายเลน 17,531.04 ไร่ แหล่งกักเก็บ Blue Carbon ของโครงการ Blu Green Token"
