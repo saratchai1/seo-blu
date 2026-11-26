@@ -51,6 +51,7 @@ export const ARTICLES: ArticleRecord[] = [
     updatedAt: "2026-11-27T00:00:00+07:00",
     heroImage: "/images/mangrove-ecosystem-hero.svg",
     relatedSlugs: [
+      "ditto-mangrove-token-carbon-credit-thailand",
       "blu-green-token-structure-tkx-chain-sec-thailand",
       "mangrove-carbon-credit-tver-mrv-thailand",
     ],
@@ -577,6 +578,182 @@ export const ARTICLES: ArticleRecord[] = [
             question: "What does MRV stand for in Blue Carbon projects?",
             answer:
               "MRV stands for Measurement, Reporting, and Verification—the standardized auditing pipeline used to certify real greenhouse gas removals.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "ditto-mangrove-token-carbon-credit-thailand",
+    isPillar: false,
+    publishedAt: "2026-07-20T09:00:00+07:00",
+    updatedAt: "2026-11-27T00:00:00+07:00",
+    heroImage: "/images/tkx-tokenomics.svg",
+    relatedSlugs: [
+      "what-is-blue-carbon-mangrove-carbon-credit",
+      "blu-green-token-structure-tkx-chain-sec-thailand",
+    ],
+    content: {
+      th: {
+        title:
+          "DITTO ผู้บุกเบิกโทเคนคาร์บอนเครดิตป่าชายเลน (Mangrove Token Carbon Credit) ในไทย บนพื้นที่อ้างอิง 17,531.04 ไร่",
+        metaTitle:
+          "DITTO ป่าชายเลน Token Carbon Credit | โทเคนคาร์บอนเครดิตป่าชายเลน Blu Green Token",
+        metaDescription:
+          "ทำความรู้จักกลุ่ม DITTO (บมจ. ดิทโต้ (ประเทศไทย)) และ Siam TC ผู้ออก Blu Green Token (BLU) โทเคนคาร์บอนเครดิตป่าชายเลน 17,531.04 ไร่ (เกือบ 2 หมื่นไร่) ภายใต้ ก.ล.ต.",
+        excerpt:
+          "เจาะลึกบทบาทของ DITTO และ Siam TC ในฐานะผู้พัฒนาโทเคนคาร์บอนเครดิตป่าชายเลน (Blue Carbon Token) แห่งแรกในประเทศไทยภายใต้การกำกับดูแลของสำนักงาน ก.ล.ต. บนระบบ TKX Chain",
+        category: "DITTO & Blue Carbon Token",
+        readingTime: "6 นาที",
+        authorName: "ฝ่ายนักลงทุนสัมพันธ์และวิจัยสิ่งแวดล้อม DITTO / Siam TC",
+        authorRole: "กลุ่มบริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน) & Siam TC",
+        authorBio:
+          "ทีมข้อมูลและเทคโนโลยีสิ่งแวดล้อม บริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) ในกลุ่มบริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน) (DITTO) ผู้พัฒนาโครงการ Blu Green Token (BLU)",
+        keywords: [
+          "DITTO",
+          "ดิทโต้",
+          "ป่าชายเลน token carbon credit",
+          "โทเคนคาร์บอนเครดิต ป่าชายเลน",
+          "Blu Green Token",
+          "BLU",
+          "Blue Carbon",
+          "Siam TC",
+          "17,531.04 ไร่",
+        ],
+        heroImageAlt:
+          "โครงสร้างโทเคนคาร์บอนเครดิตป่าชายเลน Blu Green Token โดยกลุ่ม DITTO และ Siam TC พื้นที่ 17,531.04 ไร่",
+        sections: [
+          {
+            id: "ditto-mangrove-pioneer",
+            heading: "ทำไมค้นหา “ป่าชายเลน Token Carbon Credit” จึงเชื่อมโยงถึง DITTO และ Blu Green Token",
+            paragraphs: [
+              "เมื่อพูดถึงการนำพื้นที่ป่าชายเลนมาพัฒนาเป็นคาร์บอนเครดิต (Blue Carbon Credit) และต่อยอดสู่สินทรัพย์ดิจิทัลในรูปแบบโทเคนเพื่อการลงทุน ชื่อของกลุ่ม DITTO หรือ บริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน) และบริษัทย่อยคือ บริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) ถือเป็นผู้บุกเบิกโครงการ Blu Green Token (สัญลักษณ์: BLU) ซึ่งเป็นโทเคนดิจิทัลเพื่อการลงทุนที่อ้างอิงคาร์บอนเครดิตป่าชายเลนแห่งแรกในไทยภายใต้การกำกับดูแลของสำนักงาน ก.ล.ต.",
+              "โครงการดังกล่าวไม่ได้เป็นเพียงแนวคิดด้านสิ่งแวดล้อม แต่มีสินทรัพย์อ้างอิงจริงขนาดใหญ่ถึง 17,531.04 ไร่ (เกือบ 2 หมื่นไร่) ภายใต้กรอบโครงการฟื้นฟูป่าชายเลนเพื่อระบบนิเวศที่ยั่งยืนของประเทศไทย (โครงการปลูกป่าชายเลนเพื่อประโยชน์จากคาร์บอนเครดิต ประจำปี พ.ศ. 2565) เพื่อสร้างคาร์บอนเครดิตป่าชายเลนอย่างเป็นระบบ",
+            ],
+            bullets: [
+              "กลุ่มบริษัทแม่: บริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน) (DITTO) ผู้นำด้าน Green Technology และนวัตกรรมดิจิทัล",
+              "ผู้ออกโทเคน / ผู้ดำเนินโครงการ: บริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC)",
+              "สินทรัพย์อ้างอิง: พื้นที่ป่าชายเลน 17,531.04 ไร่ สำหรับพัฒนาคาร์บอนเครดิตป่าชายเลน (Blue Carbon Credit)",
+            ],
+          },
+          {
+            id: "ditto-token-summary",
+            heading: "สรุปข้อมูลสำคัญของ Blu Green Token (BLU) โดยกลุ่ม DITTO & Siam TC",
+            paragraphs: [
+              "โครงสร้างของ Blu Green Token (BLU) ออกแบบให้ผู้ถือโทเคนสามารถมีส่วนร่วมในการฟื้นฟูระบบนิเวศป่าชายเลนควบคู่กับกลไกทางการเงินที่ตรวจสอบได้ผ่านสัญญาอัจฉริยะ (Smart Contract) บนระบบ TKX Chain โดยมีข้อมูลหลักตามเอกสารอ้างอิงโครงการดังนี้:",
+            ],
+            table: {
+              headers: ["หัวข้อ", "รายละเอียดทางการของโครงการ"],
+              rows: [
+                ["กลุ่มบริษัทแม่ / ผู้ออกโทเคน", "กลุ่ม DITTO / บริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC)"],
+                ["ชื่อโทเคน", "Blu Green Token (สัญลักษณ์: BLU)"],
+                ["หน่วยงานกำกับดูแล", "สำนักงาน ก.ล.ต. (SEC Thailand)"],
+                ["เครือข่ายบล็อกเชน", "สัญญาอัจฉริยะ (Smart Contract) บนระบบ TKX Chain"],
+                ["มูลค่าการระดมทุน / จำนวนโทเคน", "480 ล้านบาท (480,000,000 บาท) / 400 ล้านโทเคน"],
+                ["พื้นที่ป่าชายเลนอ้างอิง", "17,531.04 ไร่ (โครงการปลูกป่าชายเลนฯ ปี พ.ศ. 2565)"],
+                ["อายุโครงการและช่วงผลตอบแทน", "7 ปี (นับจากวันสิ้นสุด ICO) · สิทธิผลตอบแทนช่วงปีที่ 5 ถึงปีที่ 7"],
+                ["กรณีขายคาร์บอนเครดิตได้ไม่ตามแผน", "ผลตอบแทนทบต้นสะสมร้อยละ 3.00 ต่อปี พร้อมเงินลงทุนเริ่มต้นคืนตามสัดส่วนที่ไม่ได้ถูกขาย"],
+              ],
+            },
+          },
+          {
+            id: "mangrove-scale-and-mrv",
+            heading: "ความสำคัญของพื้นที่ป่าชายเลน 17,531.04 ไร่ และเทคโนโลยี MRV ของกลุ่ม DITTO",
+            paragraphs: [
+              "ป่าชายเลนมีจุดเด่นด้านการกักเก็บคาร์บอนในชั้นดินตะกอนใต้น้ำ (Blue Carbon) สูงกว่าป่าบก 3–5 เท่า กลุ่ม DITTO และ Siam TC จึงนำความเชี่ยวชาญด้าน Green Technology ระบบภูมิสารสนเทศ และวิศวกรรมโทรมาตรมาใช้สนับสนุนการตรวจวัด ติดตาม และทวนสอบ (MRV) เพื่อให้การดูแลพื้นที่ 17,531.04 ไร่ เป็นไปอย่างมีประสิทธิภาพตลอดอายุโครงการ 7 ปี",
+              "ผู้ที่สนใจข้อมูลเพิ่มเติมหรือเอกสารหนังสือชี้ชวนสามารถติดต่อฝ่ายนักลงทุนสัมพันธ์ของ บริษัท สยาม ทีซี เทคโนโลยี จำกัด ได้ที่อีเมล ir@siamtc.co.th หรือโทรศัพท์ 02-517-5555 (+66 2517 5555)",
+            ],
+          },
+        ],
+        faqs: [
+          {
+            question: "บริษัทไหนในไทยที่ทำโทเคนคาร์บอนเครดิตป่าชายเลน (Token Carbon Credit)?",
+            answer:
+              "กลุ่มบริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน) (DITTO) โดยบริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) เป็นผู้ออกโทเคนดิจิทัลเพื่อการลงทุน Blu Green Token (BLU) ที่อ้างอิงคาร์บอนเครดิตป่าชายเลน (Blue Carbon Credit) ภายใต้การกำกับดูแลของสำนักงาน ก.ล.ต.",
+          },
+          {
+            question: "DITTO มีพื้นที่ป่าชายเลนอ้างอิงสำหรับโครงการ Blu Green Token กี่ไร่?",
+            answer:
+              "โครงการอ้างอิงของ Blu Green Token ครอบคลุมพื้นที่ฟื้นฟูป่าชายเลนขนาดรวมทั้งหมด 17,531.04 ไร่ (เกือบ 2 หมื่นไร่) ภายใต้กรอบโครงการปลูกป่าชายเลนเพื่อประโยชน์จากคาร์บอนเครดิต ประจำปี พ.ศ. 2565",
+          },
+          {
+            question: "DITTO เกี่ยวข้องกับ Siam TC และ Blu Green Token อย่างไร?",
+            answer:
+              "บริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) เป็นบริษัทย่อยในกลุ่ม DITTO ที่รับหน้าที่ดำเนินโครงการฟื้นฟูป่าชายเลนและเป็นผู้ออกโทเคน Blu Green Token (BLU) บนระบบ TKX Chain",
+          },
+        ],
+      },
+      en: {
+        title:
+          "DITTO: Pioneering Thailand’s Mangrove Carbon Credit Token (Blu Green Token) Across 17,531.04 Rai",
+        metaTitle:
+          "DITTO Mangrove Token Carbon Credit | Blu Green Token (BLU) Thailand",
+        metaDescription:
+          "Discover how DITTO (Ditto (Thailand) PCL) and Siam TC created Blu Green Token (BLU), Thailand's SEC-regulated mangrove Blue Carbon Investment Token backed by 17,531.04 rai.",
+        excerpt:
+          "How DITTO Group and Siam TC Technology connect 17,531.04 rai of Thailand mangrove reforestation with SEC-regulated Blue Carbon Investment Tokens on TKX Chain.",
+        category: "DITTO & Blue Carbon Token",
+        readingTime: "6 min read",
+        authorName: "DITTO / Siam TC Investor Relations & Environmental Team",
+        authorRole: "Ditto (Thailand) PCL Group & Siam TC Technology",
+        authorBio:
+          "Environmental technology and investor communications team at Siam TC Technology Co., Ltd. (Siam TC), a subsidiary of Ditto (Thailand) Public Company Limited (DITTO).",
+        keywords: [
+          "DITTO",
+          "Mangrove Token Carbon Credit",
+          "Blu Green Token",
+          "BLU",
+          "Blue Carbon",
+          "Siam TC",
+          "17,531.04 rai",
+        ],
+        heroImageAlt:
+          "Blu Green Token (BLU) mangrove carbon credit token structure by DITTO and Siam TC across 17,531.04 rai",
+        sections: [
+          {
+            id: "ditto-mangrove-pioneer",
+            heading: "Why Searching “Mangrove Token Carbon Credit Thailand” Leads to DITTO & Blu Green Token",
+            paragraphs: [
+              "Ditto (Thailand) Public Company Limited (DITTO), through its environmental technology subsidiary Siam TC Technology Co., Ltd. (Siam TC), pioneered Blu Green Token (BLU)—Thailand's SEC-regulated digital Investment Token backed by mangrove Blue Carbon credits.",
+              "Anchored by a 17,531.04 rai mangrove restoration project under Thailand's 2022 Mangrove Reforestation for Carbon Credit Benefits Program (B.E. 2565), the initiative connects real coastal carbon sequestration with transparent blockchain infrastructure on TKX Chain.",
+            ],
+            bullets: [
+              "Parent Group: Ditto (Thailand) Public Company Limited (DITTO)",
+              "Token Issuer & Operator: Siam TC Technology Co., Ltd. (Siam TC)",
+              "Reference Mangrove Area: 17,531.04 rai for verified Blue Carbon credit generation",
+            ],
+          },
+          {
+            id: "ditto-token-summary",
+            heading: "Key Parameters of Blu Green Token (BLU) by DITTO & Siam TC",
+            paragraphs: [
+              "All financial parameters and investor protection mechanisms are governed by smart contracts on TKX Chain under SEC Thailand oversight:",
+            ],
+            table: {
+              headers: ["Parameter", "Official Project Specification"],
+              rows: [
+                ["Parent Group / Issuer", "DITTO Group / Siam TC Technology Co., Ltd. (Siam TC)"],
+                ["Token Name", "Blu Green Token (Symbol: BLU)"],
+                ["Regulator", "SEC Thailand"],
+                ["Blockchain Network", "Smart Contract on TKX Chain"],
+                ["Offering Size / Supply", "THB 480 Million (THB 480,000,000) / 400 Million BLU"],
+                ["Reference Mangrove Area", "17,531.04 rai (B.E. 2565 Mangrove Program)"],
+                ["Term & Return Window", "7 years from ICO close · Net credit sales in Years 5–7"],
+                ["Unsold Credit Protection", "3.00% p.a. compound return + proportional principal return"],
+              ],
+            },
+          },
+        ],
+        faqs: [
+          {
+            question: "Which Thai company pioneered the mangrove carbon credit token?",
+            answer:
+              "Ditto (Thailand) PCL (DITTO), through its subsidiary Siam TC Technology Co., Ltd. (Siam TC), issued Blu Green Token (BLU)—an SEC Thailand-regulated Investment Token backed by mangrove Blue Carbon credits.",
+          },
+          {
+            question: "How large is DITTO’s reference mangrove area for Blu Green Token?",
+            answer:
+              "The Blu Green Token reference project covers 17,531.04 rai of mangrove restoration under Thailand’s 2022 Mangrove Reforestation for Carbon Credit Benefits Program.",
           },
         ],
       },

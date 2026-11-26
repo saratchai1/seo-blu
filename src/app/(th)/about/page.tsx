@@ -7,9 +7,9 @@ import { buildBreadcrumbSchema, buildOrganizationSchema } from "@/lib/schema";
 export const metadata: Metadata = buildPageMetadata({
   locale: "th",
   thPath: "/about",
-  title: "เกี่ยวกับเรา (Siam TC) & นักลงทุนสัมพันธ์ | Blu Green Token",
+  title: "เกี่ยวกับเรา (กลุ่ม DITTO & Siam TC) | Blu Green Token",
   description:
-    "รู้จักบริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) ผู้ออกโทเคน Blu Green Token ผู้เชี่ยวชาญด้านเทคโนโลยีสิ่งแวดล้อมและ Green Technology พร้อมช่องทางติดต่อ ir@siamtc.co.th",
+    "รู้จักกลุ่ม DITTO (บมจ. ดิทโต้ (ประเทศไทย)) และบริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) ผู้ออกโทเคนคาร์บอนเครดิตป่าชายเลน Blu Green Token ติดต่อ ir@siamtc.co.th",
 });
 
 export default function ThaiAboutPage() {

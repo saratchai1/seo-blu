@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { BRAND, Locale, SITE_URL, localizePath } from "./site-config";
+import { BRAND, Locale, SITE_URL, canonicalUrl } from "./site-config";
 
 interface BuildPageMetadataOptions {
   locale: Locale;
@@ -26,9 +26,9 @@ export function buildPageMetadata({
   authors,
   imagePath = "/opengraph-image",
 }: BuildPageMetadataOptions): Metadata {
-  const thUrl = `${SITE_URL}${localizePath("th", thPath)}`;
-  const enUrl = `${SITE_URL}${localizePath("en", thPath)}`;
-  const canonicalUrl = locale === "th" ? thUrl : enUrl;
+  const thUrl = canonicalUrl("th", thPath);
+  const enUrl = canonicalUrl("en", thPath);
+  const canonical = locale === "th" ? thUrl : enUrl;
   const ogImageUrl = imagePath.startsWith("http") ? imagePath : `${SITE_URL}${imagePath}`;
 
   return {
@@ -37,7 +37,7 @@ export function buildPageMetadata({
     description,
     keywords,
     alternates: {
-      canonical: canonicalUrl,
+      canonical,
       languages: {
         th: thUrl,
         en: enUrl,
@@ -47,7 +47,7 @@ export function buildPageMetadata({
     openGraph: {
       title,
       description,
-      url: canonicalUrl,
+      url: canonical,
       siteName: BRAND.name,
       locale: locale === "th" ? "th_TH" : "en_US",
       alternateLocale: locale === "th" ? ["en_US"] : ["th_TH"],

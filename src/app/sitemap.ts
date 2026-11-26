@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { ARTICLES } from "@/data/articles";
-import { NAV_ITEMS, SITE_URL, localizePath } from "@/lib/site-config";
+import { NAV_ITEMS, canonicalUrl } from "@/lib/site-config";
 
 export const dynamic = "force-static";
 
@@ -8,8 +8,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date("2026-11-27T00:00:00.000Z");
 
   const staticEntries: MetadataRoute.Sitemap = NAV_ITEMS.flatMap((item) => {
-    const thUrl = `${SITE_URL}${item.thPath}`;
-    const enUrl = `${SITE_URL}${item.enPath}`;
+    const thUrl = canonicalUrl("th", item.thPath);
+    const enUrl = canonicalUrl("en", item.thPath);
     const priority = item.key === "home" ? 1.0 : item.key === "articles" || item.key === "projects" ? 0.9 : 0.8;
 
     return [
@@ -41,8 +41,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   });
 
   const articleEntries: MetadataRoute.Sitemap = ARTICLES.flatMap((article) => {
-    const thUrl = `${SITE_URL}${localizePath("th", `/articles/${article.slug}`)}`;
-    const enUrl = `${SITE_URL}${localizePath("en", `/articles/${article.slug}`)}`;
+    const thUrl = canonicalUrl("th", `/articles/${article.slug}`);
+    const enUrl = canonicalUrl("en", `/articles/${article.slug}`);
     const lastMod = new Date(article.updatedAt);
 
     return [

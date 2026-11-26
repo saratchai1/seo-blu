@@ -7,9 +7,9 @@ import { buildBreadcrumbSchema, buildOrganizationSchema } from "@/lib/schema";
 export const metadata: Metadata = buildPageMetadata({
   locale: "en",
   thPath: "/about",
-  title: "About Us (Siam TC) & Investor Relations | Blu Green Token",
+  title: "About Us (DITTO & Siam TC) & Investor Relations | Blu Green Token",
   description:
-    "Learn about Siam TC Technology Co., Ltd. (Siam TC), the issuer of Blu Green Token (BLU), and contact Investor Relations at ir@siamtc.co.th.",
+    "Learn about Siam TC Technology Co., Ltd. (a DITTO Group company), issuer of Thailand's mangrove Blue Carbon Investment Token (BLU), and contact ir@siamtc.co.th.",
 });
 
 export default function EnglishAboutPage() {

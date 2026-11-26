@@ -70,6 +70,18 @@ export const FAQ_ENTRIES: FaqEntry[] = [
     },
   },
   {
+    id: "ditto-mangrove-token",
+    category: { th: "กลุ่ม DITTO & คาร์บอนเครดิตป่าชายเลน", en: "DITTO & Mangrove Token" },
+    question: {
+      th: "DITTO เกี่ยวข้องกับ Blu Green Token และโครงการโทเคนคาร์บอนเครดิตป่าชายเลนในไทยอย่างไร?",
+      en: "How is DITTO connected to Blu Green Token and Thailand’s mangrove carbon credit token?",
+    },
+    answer: {
+      th: "บริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน) (DITTO) เป็นบริษัทแม่ของบริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) ซึ่งเป็นผู้ออกโทเคนดิจิทัลเพื่อการลงทุน Blu Green Token (BLU) ภายใต้การกำกับดูแลของสำนักงาน ก.ล.ต. โดยนำโครงการฟื้นฟูป่าชายเลนขนาดใหญ่ 17,531.04 ไร่ (เกือบ 2 หมื่นไร่) มาเป็นโครงการอ้างอิงในการสร้างคาร์บอนเครดิตป่าชายเลน (Blue Carbon Credit) นับเป็นโทเคนดิจิทัลเพื่อการลงทุนที่อ้างอิงคาร์บอนเครดิตป่าชายเลนโครงการแรกในไทยภายใต้ ก.ล.ต.",
+      en: "Ditto (Thailand) Public Company Limited (DITTO) is the parent company of Siam TC Technology Co., Ltd. (Siam TC), the issuer of Blu Green Token (BLU). Regulated by SEC Thailand, the project backs the digital investment token with 17,531.04 rai of mangrove restoration in Thailand to generate Blue Carbon credits.",
+    },
+  },
+  {
     id: "issuer-contact",
     category: { th: "ผู้ออกโทเคนและนักลงทุนสัมพันธ์", en: "Issuer & Investor Relations" },
     question: {
@@ -77,8 +89,8 @@ export const FAQ_ENTRIES: FaqEntry[] = [
       en: "Who is the issuer of Blu Green Token and how can investors contact Investor Relations?",
     },
     answer: {
-      th: "ผู้ออกโทเคนคือ บริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) ผู้เชี่ยวชาญด้านเทคโนโลยีสิ่งแวดล้อมและ Green Technology สามารถติดต่อฝ่ายนักลงทุนสัมพันธ์ได้ทางอีเมล ir@siamtc.co.th หรือโทรศัพท์ 02-517-5555 (+66 2517 5555)",
-      en: "The token issuer is Siam TC Technology Co., Ltd. (Siam TC), specializing in environmental and green technology solutions. Investor Relations can be reached via email at ir@siamtc.co.th or by telephone at 02-517-5555 (+66 2517 5555).",
+      th: "ผู้ออกโทเคนคือ บริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) ในกลุ่มบริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน) (DITTO) สามารถติดต่อฝ่ายนักลงทุนสัมพันธ์ได้ทางอีเมล ir@siamtc.co.th หรือโทรศัพท์ 02-517-5555 (+66 2517 5555)",
+      en: "The token issuer is Siam TC Technology Co., Ltd. (Siam TC), a subsidiary of Ditto (Thailand) Public Company Limited (DITTO). Investor Relations can be reached via email at ir@siamtc.co.th or by telephone at 02-517-5555 (+66 2517 5555).",
     },
   },
 ];

@@ -12,16 +12,18 @@ export const metadata: Metadata = buildPageMetadata({
   locale: "th",
   thPath: "/",
   title:
-    "Blu Green Token | โทเคนดิจิทัลเพื่อการลงทุน คาร์บอนเครดิตป่าชายเลน (Blue Carbon)",
+    "Blu Green Token โดย DITTO | โทเคนคาร์บอนเครดิตป่าชายเลน (Blue Carbon Token)",
   description:
-    "ร่วมฟื้นฟูป่าชายเลน 17,531.04 ไร่ กับ Blu Green Token โทเคนดิจิทัลเพื่อการลงทุนด้านสิ่งแวดล้อมและ Blue Carbon ภายใต้การกำกับดูแลของสำนักงาน ก.ล.ต.",
+    "รู้จัก Blu Green Token (BLU) โทเคนคาร์บอนเครดิตป่าชายเลน (Token Carbon Credit) โครงการแรกในไทยภายใต้ ก.ล.ต. จากกลุ่ม DITTO & Siam TC ฟื้นฟูป่าชายเลน 17,531.04 ไร่ (เกือบ 2 หมื่นไร่)",
   keywords: [
+    "DITTO",
+    "ดิทโต้",
+    "ป่าชายเลน token carbon credit",
+    "โทเคนคาร์บอนเครดิต ป่าชายเลน",
     "Blu Green Token",
     "BLU",
     "Blue Carbon",
-    "บลูคาร์บอน",
     "คาร์บอนเครดิตป่าชายเลน",
-    "โทเคนดิจิทัลเพื่อการลงทุน",
     "TKX Chain",
   ],
 });

@@ -9,10 +9,16 @@ export function assetPath(path: string): string {
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") || "https://blufinance.co";
 
+export const TRAILING_SLASH = process.env.NEXT_PUBLIC_TRAILING_SLASH === "true";
+
 export const BRAND = {
   name: "Blu Green Token",
   symbol: "BLU",
   domain: "blufinance.co",
+  parentShort: "DITTO",
+  parentCompanyTh: "บริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน) (DITTO)",
+  parentCompanyEn: "Ditto (Thailand) Public Company Limited (DITTO)",
+  parentWebsite: "https://www.dittothailand.com",
   issuerTh: "บริษัท สยาม ทีซี เทคโนโลยี จำกัด",
   issuerEn: "Siam TC Technology Co., Ltd. (Siam TC)",
   regulatorTh:
@@ -114,4 +120,13 @@ export function getSwitchLocalePath(currentPathname: string, targetLocale: Local
   const isCurrentlyEn = clean === "/en" || clean.startsWith("/en/");
   const baseTh = isCurrentlyEn ? clean.slice(3) || "/" : clean;
   return localizePath(targetLocale, baseTh);
+}
+
+export function canonicalUrl(locale: Locale, thPath: string): string {
+  const localized = localizePath(locale, thPath);
+  if (localized === "/") {
+    return `${SITE_URL}/`;
+  }
+  const suffix = TRAILING_SLASH && !localized.endsWith("/") ? "/" : "";
+  return `${SITE_URL}${localized}${suffix}`;
 }

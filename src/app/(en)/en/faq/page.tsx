@@ -8,9 +8,9 @@ import { buildBreadcrumbSchema, buildFaqSchema } from "@/lib/schema";
 export const metadata: Metadata = buildPageMetadata({
   locale: "en",
   thPath: "/faq",
-  title: "Frequently Asked Questions (FAQ) | Blu Green Token (BLU)",
+  title: "FAQ | DITTO & Blu Green Token (BLU) Mangrove Carbon Credit Token",
   description:
-    "Answers to investor questions about Blu Green Token (BLU), SEC Thailand oversight, TKX Chain, the 17,531.04 rai mangrove project, and Years 5–7 returns.",
+    "Investor answers about DITTO, Siam TC, and Blu Green Token (BLU): SEC Thailand oversight, TKX Chain, 17,531.04 rai mangrove project, and Years 5–7 returns.",
 });
 
 export default function EnglishFaqPage() {

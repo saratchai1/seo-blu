@@ -25,8 +25,8 @@ export function SiteShell({ locale, children }: SiteShellProps) {
               </p>
               <p className="text-sm leading-relaxed text-slate-400">
                 {isTh
-                  ? "โทเคนดิจิทัลเพื่อการลงทุน (Investment Token) เพื่ออนุรักษ์สิ่งแวดล้อมและฟื้นฟูป่าชายเลน 17,531.04 ไร่ บนระบบ TKX Chain ภายใต้การกำกับดูแลของสำนักงาน ก.ล.ต."
-                  : "SEC Thailand-regulated digital Investment Token on TKX Chain supporting 17,531.04 rai of mangrove reforestation and Blue Carbon credit generation."}
+                  ? "โทเคนดิจิทัลเพื่อการลงทุนที่อ้างอิงคาร์บอนเครดิตป่าชายเลน (Blue Carbon Token) แห่งแรกในไทยภายใต้ ก.ล.ต. โดยกลุ่ม DITTO และบริษัท สยาม ทีซี เทคโนโลยี จำกัด พื้นที่อ้างอิง 17,531.04 ไร่ บนระบบ TKX Chain"
+                  : "Thailand's SEC-regulated mangrove Blue Carbon Investment Token on TKX Chain by DITTO Group and Siam TC Technology, backed by 17,531.04 rai of mangrove reforestation."}
               </p>
             </div>
 
@@ -54,6 +54,9 @@ export function SiteShell({ locale, children }: SiteShellProps) {
               </p>
               <p className="text-sm font-medium text-white">
                 {isTh ? BRAND.issuerTh : BRAND.issuerEn}
+              </p>
+              <p className="text-xs text-sky-300">
+                {isTh ? `กลุ่มบริษัท ${BRAND.parentCompanyTh}` : `Parent Group: ${BRAND.parentCompanyEn}`}
               </p>
               <div className="space-y-1.5 text-sm text-slate-400">
                 <p className="flex items-center gap-2">

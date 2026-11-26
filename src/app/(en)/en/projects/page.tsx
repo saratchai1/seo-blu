@@ -7,9 +7,9 @@ import { buildBreadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = buildPageMetadata({
   locale: "en",
   thPath: "/projects",
-  title: "17,531.04 Rai Mangrove Reference Project | Blu Green Token (Blue Carbon)",
+  title: "17,531.04 Rai Mangrove Reference Project by DITTO | Blu Green Token",
   description:
-    "Explore the 17,531.04 rai mangrove reforestation project under Thailand's 2022 Mangrove Reforestation for Carbon Credit Benefits Program powering Blu Green Token.",
+    "Explore the 17,531.04 rai mangrove reforestation project operated by Siam TC (DITTO Group) powering Thailand's mangrove Blue Carbon credit token.",
 });
 
 export default function EnglishProjectsPage() {

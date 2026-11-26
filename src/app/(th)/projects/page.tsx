@@ -7,9 +7,9 @@ import { buildBreadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = buildPageMetadata({
   locale: "th",
   thPath: "/projects",
-  title: "โครงการอ้างอิงป่าชายเลน 17,531.04 ไร่ | Blu Green Token (Blue Carbon)",
+  title: "โครงการอ้างอิงป่าชายเลน 17,531.04 ไร่ โดยกลุ่ม DITTO | Blu Green Token",
   description:
-    "รายละเอียดโครงการอ้างอิงฟื้นฟูป่าชายเลน 17,531.04 ไร่ ภายใต้โครงการปลูกป่าชายเลนเพื่อประโยชน์จากคาร์บอนเครดิต ปี พ.ศ. 2565 แหล่งสร้าง Blue Carbon Credit ของ Blu Green Token",
+    "รายละเอียดโครงการอ้างอิงฟื้นฟูป่าชายเลน 17,531.04 ไร่ (เกือบ 2 หมื่นไร่) โดยกลุ่ม DITTO และ Siam TC เพื่อสร้าง Blue Carbon Credit สำหรับโทเคน Blu Green Token",
 });
 
 export default function ThaiProjectsPage() {

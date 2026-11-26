@@ -41,16 +41,16 @@ export default function OpenGraphImage() {
             B
           </div>
           <div style={{ fontSize: "24px", fontWeight: 700, color: "#7dd3fc" }}>
-            BLU GREEN TOKEN · blufinance.co
+            BLU GREEN TOKEN BY DITTO & SIAM TC · blufinance.co
           </div>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
           <div style={{ fontSize: "52px", fontWeight: 800, lineHeight: 1.15 }}>
-            Mangrove Blue Carbon Investment Token
+            Mangrove Blue Carbon Token (BLU)
           </div>
           <div style={{ fontSize: "26px", color: "#cbd5e1", lineHeight: 1.4 }}>
-            17,531.04 Rai Mangrove Reforestation · TKX Chain · SEC Thailand Regulated
+            DITTO & Siam TC · 17,531.04 Rai Mangrove Carbon Credit · TKX Chain · SEC Thailand
           </div>
         </div>
 

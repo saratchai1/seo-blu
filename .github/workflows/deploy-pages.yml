@@ -38,6 +38,7 @@ jobs:
           GITHUB_PAGES: "true"
           NEXT_PUBLIC_BASE_PATH: "/seo-blu"
           NEXT_PUBLIC_SITE_URL: "https://saratchai1.github.io/seo-blu"
+          NEXT_PUBLIC_TRAILING_SLASH: "true"
         run: npm run build
 
       - name: Upload artifact

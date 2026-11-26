@@ -11,13 +11,14 @@ import {
 export const metadata: Metadata = buildPageMetadata({
   locale: "en",
   thPath: "/",
-  title: "Blu Green Token | Mangrove Blue Carbon Investment Token Thailand",
+  title: "Blu Green Token by DITTO | Thailand Mangrove Carbon Credit Token (Blue Carbon)",
   description:
-    "Support 17,531.04 rai of mangrove reforestation in Thailand with Blu Green Token (BLU)—an SEC Thailand-regulated Blue Carbon Investment Token on TKX Chain.",
+    "Explore Blu Green Token (BLU) by DITTO & Siam TC—Thailand's SEC-regulated mangrove Blue Carbon Investment Token on TKX Chain backed by 17,531.04 rai of mangrove restoration.",
   keywords: [
+    "DITTO",
     "Blu Green Token",
     "BLU",
-    "Mangrove Blue Carbon Investment Token Thailand",
+    "Mangrove Token Carbon Credit Thailand",
     "Blue Carbon",
     "TKX Chain",
     "SEC Thailand",

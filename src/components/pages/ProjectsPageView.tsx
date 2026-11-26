@@ -59,10 +59,12 @@ export function ProjectsPageView({ locale }: ProjectsPageViewProps) {
           <div>
             <p className="flex items-center gap-1.5 text-xs font-bold uppercase text-slate-500">
               <ShieldCheck className="h-4 w-4 text-sky-600" aria-hidden="true" />
-              {isTh ? "ผู้ดำเนินโครงการ" : "Project Operator"}
+              {isTh ? "ผู้ดำเนินโครงการ (กลุ่ม DITTO)" : "Project Operator (DITTO Group)"}
             </p>
             <p className="mt-1 text-base font-bold text-slate-900">
-              {isTh ? BRAND.issuerTh : BRAND.issuerEn}
+              {isTh
+                ? `${BRAND.issuerTh} (กลุ่ม ${BRAND.parentShort})`
+                : `${BRAND.issuerEn} (${BRAND.parentShort} Group)`}
             </p>
           </div>
         </div>

@@ -36,19 +36,21 @@ export function HomePageView({ locale }: HomePageViewProps) {
           <div className="space-y-6 lg:col-span-7">
             <span className="inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-400/10 px-3.5 py-1.5 text-xs font-semibold text-sky-200">
               <ShieldCheck className="h-4 w-4 text-emerald-400" aria-hidden="true" />
-              {isTh ? "ภายใต้การกำกับดูแลของสำนักงาน ก.ล.ต. · TKX Chain" : "Regulated by SEC Thailand · TKX Chain"}
+              {isTh
+                ? "โดยกลุ่ม DITTO & Siam TC · ภายใต้สำนักงาน ก.ล.ต. · TKX Chain"
+                : "By DITTO & Siam TC · Regulated by SEC Thailand · TKX Chain"}
             </span>
 
             <h1 className="text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
               {isTh
-                ? "Blu Green Token (BLU) โทเคนดิจิทัลเพื่อการลงทุน คาร์บอนเครดิตป่าชายเลน (Blue Carbon)"
-                : "Blu Green Token (BLU): Thailand’s Mangrove Blue Carbon Investment Token"}
+                ? "Blu Green Token (BLU) โดย DITTO: โทเคนคาร์บอนเครดิตป่าชายเลน (Blue Carbon Token)"
+                : "Blu Green Token (BLU) by DITTO: Thailand’s Mangrove Blue Carbon Token"}
             </h1>
 
             <p className="max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
               {isTh
-                ? "ร่วมฟื้นฟูและบำรุงรักษาป่าชายเลนขนาด 17,531.04 ไร่ เพื่อสร้างคาร์บอนเครดิตป่าชายเลน (Blue Carbon Credit) บนระบบสัญญาอัจฉริยะ TKX Chain พร้อมกลไกผลตอบแทนจากการขายคาร์บอนเครดิตในช่วงปีที่ 5 ถึงปีที่ 7"
-                : "Connecting sustainable digital investment to 17,531.04 rai of mangrove reforestation and Blue Carbon credit generation on TKX Chain, with return distributions in Years 5 to 7."}
+                ? "โทเคนดิจิทัลเพื่อการลงทุนที่อ้างอิงคาร์บอนเครดิตป่าชายเลน (Blue Carbon Credit) แห่งแรกในไทยภายใต้สำนักงาน ก.ล.ต. โดยกลุ่ม DITTO และบริษัท สยาม ทีซี เทคโนโลยี จำกัด เชื่อมโยงการลงทุนบน TKX Chain สู่โครงการฟื้นฟูป่าชายเลน 17,531.04 ไร่ (เกือบ 2 หมื่นไร่)"
+                : "Thailand’s SEC-regulated digital Investment Token backed by mangrove Blue Carbon credits from DITTO Group and Siam TC, connecting TKX Chain investment to 17,531.04 rai of mangrove reforestation with return rights in Years 5 to 7."}
             </p>
 
             <div className="flex flex-wrap gap-3 pt-2">
@@ -181,6 +183,46 @@ export function HomePageView({ locale }: HomePageViewProps) {
               >
                 {isTh ? "อ่านคำถามที่พบบ่อย (FAQ)" : "View Investor FAQ"}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* DITTO & Siam TC Mangrove Token Pioneer Section */}
+      <section className="mx-auto max-w-6xl px-4 pb-10 sm:px-6">
+        <div className="rounded-3xl border border-emerald-200 bg-white p-7 shadow-sm sm:p-9">
+          <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+            <div className="max-w-3xl space-y-3">
+              <p className="text-xs font-bold uppercase tracking-wider text-emerald-700">
+                {isTh
+                  ? "DITTO × SIAM TC · MANGROVE TOKEN CARBON CREDIT"
+                  : "DITTO × SIAM TC · MANGROVE TOKEN CARBON CREDIT"}
+              </p>
+              <h2 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
+                {isTh
+                  ? "DITTO & Siam TC: ผู้บุกเบิกโทเคนคาร์บอนเครดิตป่าชายเลน (Mangrove Token Carbon Credit) ในไทย"
+                  : "DITTO & Siam TC: Pioneering Thailand’s Mangrove Carbon Credit Token"}
+              </h2>
+              <p className="text-sm leading-relaxed text-slate-700 sm:text-base">
+                {isTh
+                  ? "กลุ่มบริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน) (DITTO) โดยบริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) นำโครงการฟื้นฟูป่าชายเลนขนาดใหญ่ 17,531.04 ไร่ (เกือบ 2 หมื่นไร่) มาเป็นสินทรัพย์อ้างอิงในการออก Blu Green Token (BLU) เพื่อเปลี่ยนคาร์บอนเครดิตป่าชายเลน (Blue Carbon) เป็นโทเคนดิจิทัลเพื่อการลงทุนภายใต้การกำกับดูแลของสำนักงาน ก.ล.ต."
+                  : "Ditto (Thailand) PCL (DITTO), through its subsidiary Siam TC Technology Co., Ltd. (Siam TC), backs Blu Green Token (BLU) with 17,531.04 rai of mangrove reforestation—bridging coastal Blue Carbon credits and SEC-regulated Investment Tokens on TKX Chain."}
+              </p>
+            </div>
+            <div className="flex shrink-0 flex-wrap gap-3">
+              <Link
+                href={localizePath(locale, "/articles/ditto-mangrove-token-carbon-credit-thailand")}
+                className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-emerald-700"
+              >
+                {isTh ? "อ่านบทความ DITTO ป่าชายเลน Token" : "Read DITTO Mangrove Token Guide"}
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link
+                href={localizePath(locale, "/about")}
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-slate-50 px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-100"
+              >
+                {isTh ? "เกี่ยวกับ DITTO & Siam TC" : "About DITTO & Siam TC"}
               </Link>
             </div>
           </div>
