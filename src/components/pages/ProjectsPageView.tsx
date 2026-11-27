@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, MapPin, ShieldCheck, Trees } from "lucide-react";
 import { BRAND, Locale, assetPath, localizePath } from "@/lib/site-config";
 import { SecDisclaimerBanner } from "@/components/SecDisclaimerBanner";
+import { BlueCarbonTimelineExplorer } from "@/components/BlueCarbonTimelineExplorer";
 
 interface ProjectsPageViewProps {
   locale: Locale;
@@ -69,6 +70,8 @@ export function ProjectsPageView({ locale }: ProjectsPageViewProps) {
           </div>
         </div>
       </div>
+
+      <BlueCarbonTimelineExplorer locale={locale} />
 
       <section className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
         <h2 className="text-2xl font-bold text-slate-900">

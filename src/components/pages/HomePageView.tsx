@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle2, FileText, Leaf, ShieldCheck, Trees } from "lu
 import { ARTICLES } from "@/data/articles";
 import { BRAND, Locale, assetPath, localizePath } from "@/lib/site-config";
 import { SecDisclaimerBanner } from "@/components/SecDisclaimerBanner";
+import { BlueCarbonTimelineExplorer } from "@/components/BlueCarbonTimelineExplorer";
 
 interface HomePageViewProps {
   locale: Locale;
@@ -188,6 +189,11 @@ export function HomePageView({ locale }: HomePageViewProps) {
           </div>
         </div>
       </section>
+
+      {/* Interactive Blue Carbon & 7-Year Timeline Explorer */}
+      <div className="mx-auto max-w-6xl px-4 pb-12 sm:px-6">
+        <BlueCarbonTimelineExplorer locale={locale} />
+      </div>
 
       {/* DITTO & Siam TC Mangrove Token Pioneer Section */}
       <section className="mx-auto max-w-6xl px-4 pb-10 sm:px-6">
