@@ -350,6 +350,8 @@ export const ARTICLES: ArticleRecord[] = [
     heroImage: "/images/tkx-tokenomics.svg",
     relatedSlugs: [
       "what-is-blue-carbon-mangrove-carbon-credit",
+      "ditto-mangrove-token-carbon-credit-thailand",
+      "how-to-evaluate-investment-token-carbon-credit-sec-thailand",
       "mangrove-carbon-credit-tver-mrv-thailand",
     ],
     content: {
@@ -591,7 +593,8 @@ export const ARTICLES: ArticleRecord[] = [
     heroImage: "/images/tkx-tokenomics.svg",
     relatedSlugs: [
       "what-is-blue-carbon-mangrove-carbon-credit",
-      "blu-green-token-structure-tkx-chain-sec-thailand",
+      "mangrove-carbon-credit-vs-forest-carbon-credit-thailand",
+      "how-to-evaluate-investment-token-carbon-credit-sec-thailand",
     ],
     content: {
       th: {
@@ -754,6 +757,324 @@ export const ARTICLES: ArticleRecord[] = [
             question: "How large is DITTO’s reference mangrove area for Blu Green Token?",
             answer:
               "The Blu Green Token reference project covers 17,531.04 rai of mangrove restoration under Thailand’s 2022 Mangrove Reforestation for Carbon Credit Benefits Program.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "mangrove-carbon-credit-vs-forest-carbon-credit-thailand",
+    isPillar: false,
+    publishedAt: "2026-07-22T09:00:00+07:00",
+    updatedAt: "2026-11-27T00:00:00+07:00",
+    heroImage: "/images/blue-vs-green-carbon.svg",
+    relatedSlugs: [
+      "ditto-mangrove-token-carbon-credit-thailand",
+      "what-is-blue-carbon-mangrove-carbon-credit",
+    ],
+    content: {
+      th: {
+        title:
+          "คาร์บอนเครดิตป่าชายเลน (Blue Carbon) vs ป่าบก (Green Carbon): ทำไมกลุ่ม DITTO เลือกป่าชายเลน 17,531.04 ไร่ ออกโทเคน",
+        metaTitle:
+          "คาร์บอนเครดิตป่าชายเลน vs ป่าบก | ทำไม DITTO เลือก Blue Carbon 17,531.04 ไร่",
+        metaDescription:
+          "เปรียบเทียบคาร์บอนเครดิตป่าชายเลน (Blue Carbon) กับป่าบก (Green Carbon) ทั้งความหนาแน่นคาร์บอน 3–5 เท่า มาตรฐาน T-VER / MRV และเหตุผลที่ DITTO & Siam TC เลือกป่าชายเลน 17,531.04 ไร่ อ้างอิง Blu Green Token",
+        excerpt:
+          "เจาะลึกเหตุผลทางนิเวศวิทยาและมาตรฐาน T-VER ที่ทำให้ป่าชายเลน (Blue Carbon) กักเก็บคาร์บอนในชั้นดินได้มากกว่าป่าบก 3–5 เท่า จนกลายเป็นสินทรัพย์อ้างอิงของ Blu Green Token โดยกลุ่ม DITTO",
+        category: "Blue Carbon Science",
+        readingTime: "6 นาที",
+        authorName: "ทีมวิจัยเทคโนโลยีสิ่งแวดล้อม DITTO / Siam TC",
+        authorRole: "ผู้เชี่ยวชาญด้าน Green Technology, Blue Carbon และ MRV",
+        authorBio:
+          "ทีมวิจัยและวิศวกรรมสิ่งแวดล้อม บริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) ในกลุ่มบริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน) (DITTO) ผู้ดูแลโครงการป่าชายเลน 17,531.04 ไร่",
+        keywords: [
+          "คาร์บอนเครดิตป่าชายเลน",
+          "Blue Carbon",
+          "Green Carbon",
+          "DITTO",
+          "Siam TC",
+          "Blu Green Token",
+          "ป่าชายเลน token carbon credit",
+          "T-VER",
+        ],
+        heroImageAlt:
+          "แผนภาพเปรียบเทียบคาร์บอนเครดิตป่าชายเลน Blue Carbon กับป่าบก Green Carbon ของโครงการ Blu Green Token โดยกลุ่ม DITTO",
+        sections: [
+          {
+            id: "soil-carbon-advantage",
+            heading: "เหตุใดป่าชายเลน (Blue Carbon) จึงกักเก็บคาร์บอนในชั้นดินได้มากกว่าป่าบก 3–5 เท่า",
+            paragraphs: [
+              "แม้ป่าบก (Green Carbon) จะดูดซับก๊าซคาร์บอนไดออกไซด์ได้ดีในลำต้นและเรือนยอด แต่เมื่อเศษใบไม้หรือกิ่งไม้ร่วงหล่นลงบนพื้นดินที่มีออกซิเจน จุลินทรีย์จะย่อยสลายอินทรียวัตถุอย่างรวดเร็วและปลดปล่อยคาร์บอนส่วนหนึ่งกลับสู่ชั้นบรรยากาศ",
+              "ในทางกลับกัน ระบบนิเวศป่าชายเลน (Blue Carbon) ตั้งอยู่ในเขตน้ำขึ้นน้ำลงที่มีชั้นดินตะกอนน้ำท่วมขังและออกซิเจนต่ำ (Anaerobic Condition) ทำให้การย่อยสลายเกิดช้ามาก คาร์บอนจึงถูกตรึงสะสมอยู่ในชั้นดินตะกอนลึกได้อย่างยาวนานและหนาแน่นกว่าป่าบกเขตร้อนประมาณ 3–5 เท่าต่อหน่วยพื้นที่",
+            ],
+            table: {
+              headers: [
+                "ปัจจัยเปรียบเทียบ",
+                "คาร์บอนเครดิตป่าชายเลน (Blue Carbon)",
+                "คาร์บอนเครดิตป่าบก (Green Carbon)",
+              ],
+              rows: [
+                [
+                  "ความสามารถกักเก็บในชั้นดิน",
+                  "สูงกว่าป่าบกเขตร้อนประมาณ 3–5 เท่าต่อหน่วยพื้นที่",
+                  "ปานกลาง ขึ้นอยู่กับสภาพดินและความชื้น",
+                ],
+                [
+                  "สภาพแวดล้อมของดิน",
+                  "ดินตะกอนน้ำขึ้นน้ำลง ออกซิเจนต่ำ (Anaerobic)",
+                  "ดินแห้ง/ชื้นที่มีออกซิเจนสูง ย่อยสลายเร็วกว่า",
+                ],
+                [
+                  "ผลประโยชน์ร่วม (Co-benefits)",
+                  "ลดการกัดเซาะชายฝั่ง อนุบาลสัตว์น้ำ ประมงชุมชน",
+                  "รักษาความชุ่มชื้นและระบบนิเวศต้นน้ำบนบก",
+                ],
+                [
+                  "การประยุกต์ใช้กับโทเคนในไทย",
+                  "โครงการ Blu Green Token (BLU) โดย DITTO & Siam TC (17,531.04 ไร่)",
+                  "ส่วนใหญ่อยู่ในรูปแบบซื้อขายคาร์บอนเครดิตแบบดั้งเดิม",
+                ],
+              ],
+            },
+          },
+          {
+            id: "why-ditto-chose-mangrove",
+            heading: "ทำไมกลุ่ม DITTO และ Siam TC เลือกป่าชายเลน 17,531.04 ไร่ เป็นสินทรัพย์อ้างอิง Blu Green Token",
+            paragraphs: [
+              "บริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน) (DITTO) และบริษัทย่อยคือ บริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) เล็งเห็นศักยภาพของป่าชายเลนภายใต้กรอบโครงการฟื้นฟูป่าชายเลนเพื่อระบบนิเวศที่ยั่งยืนของประเทศไทย (โครงการปลูกป่าชายเลนเพื่อประโยชน์จากคาร์บอนเครดิต ประจำปี พ.ศ. 2565) จึงนำพื้นที่รวม 17,531.04 ไร่ (เกือบ 2 หมื่นไร่) มาเป็นโครงการอ้างอิงของ Blu Green Token (BLU)",
+              "นอกจากการฟื้นฟูและบำรุงรักษาป่าชายเลนเพื่อสร้างคาร์บอนเครดิต (Blue Carbon Credit) อันเป็นแหล่งที่มาของผลตอบแทนในช่วงปีที่ 5 ถึงปีที่ 7 แล้ว โครงการยังใช้ระบบติดตามและตรวจวัด (MRV) ร่วมกับ Green Technology เพื่อให้ผู้ถือโทเคนภายใต้การกำกับดูแลของสำนักงาน ก.ล.ต. มั่นใจในความโปร่งใสตลอดอายุโครงการ 7 ปี",
+            ],
+            bullets: [
+              "พื้นที่อ้างอิงชัดเจน: 17,531.04 ไร่ ภายใต้กรอบโครงการปลูกป่าชายเลนฯ ปี พ.ศ. 2565",
+              "มูลค่าการระดมทุนและจำนวนโทเคน: 480 ล้านบาท (400 ล้านโทเคน BLU) บนระบบ TKX Chain",
+              "กลไกคุ้มครองกรณีขายไม่ตามแผน: ผลตอบแทนทบต้นสะสมร้อยละ 3.00 ต่อปี พร้อมเงินลงทุนเริ่มต้นคืนตามสัดส่วนของคาร์บอนเครดิตอ้างอิงที่ไม่ได้ถูกขายตามแผนงาน",
+            ],
+          },
+        ],
+        faqs: [
+          {
+            question: "คาร์บอนเครดิตป่าชายเลน (Blue Carbon) แตกต่างจากป่าบกอย่างไร?",
+            answer:
+              "ป่าชายเลนมีดินตะกอนน้ำท่วมขังที่มีออกซิเจนต่ำ ทำให้กักเก็บคาร์บอนในชั้นดินได้มากกว่าป่าบกเขตร้อนประมาณ 3–5 เท่าต่อหน่วยพื้นที่ และช่วยปกป้องชายฝั่งรวมถึงเป็นแหล่งอนุบาลสัตว์น้ำให้ชุมชน",
+          },
+          {
+            question: "กลุ่ม DITTO ใช้พื้นที่ป่าชายเลนกี่ไร่ในการอ้างอิงโทเคน Blu Green Token?",
+            answer:
+              "โครงการอ้างอิงของ Blu Green Token ครอบคลุมพื้นที่ป่าชายเลนรวมทั้งหมด 17,531.04 ไร่ ดำเนินงานโดยบริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) ในกลุ่ม DITTO",
+          },
+        ],
+      },
+      en: {
+        title:
+          "Mangrove Blue Carbon vs. Terrestrial Green Carbon Credits: Why DITTO Backed Blu Green Token with 17,531.04 Rai",
+        metaTitle:
+          "Mangrove Blue Carbon vs. Green Carbon | DITTO Blu Green Token (17,531.04 Rai)",
+        metaDescription:
+          "Compare mangrove Blue Carbon credits vs. terrestrial Green Carbon (3–5x soil storage, anaerobic sediments, T-VER MRV) and learn why DITTO & Siam TC chose 17,531.04 rai for BLU.",
+        excerpt:
+          "How tidal mangrove sediments store 3–5x more carbon per unit area than terrestrial forests and why DITTO & Siam TC selected 17,531.04 rai of mangroves for Blu Green Token.",
+        category: "Blue Carbon Science",
+        readingTime: "6 min read",
+        authorName: "DITTO / Siam TC Environmental Research Team",
+        authorRole: "Green Technology, Blue Carbon & MRV Specialists",
+        authorBio:
+          "Environmental engineering team at Siam TC Technology Co., Ltd. (Siam TC), a subsidiary of Ditto (Thailand) PCL (DITTO), managing the 17,531.04 rai mangrove reference project.",
+        keywords: [
+          "Blue Carbon",
+          "Green Carbon",
+          "Mangrove Carbon Credit",
+          "DITTO",
+          "Siam TC",
+          "Blu Green Token",
+          "17,531.04 rai",
+        ],
+        heroImageAlt:
+          "Comparison diagram of mangrove Blue Carbon vs. terrestrial Green Carbon supporting DITTO and Siam TC Blu Green Token",
+        sections: [
+          {
+            id: "soil-carbon-advantage",
+            heading: "Why Mangrove Soils Store 3–5x More Carbon Than Terrestrial Forests",
+            paragraphs: [
+              "Terrestrial forests store most carbon in aboveground trunks and leaves, where oxygen-rich soil allows faster organic decay. Mangrove ecosystems sit in tidal waterlogged mud with low oxygen (anaerobic sediments), trapping organic carbon underground for centuries at roughly 3–5 times the soil density of terrestrial tropical forests.",
+            ],
+            table: {
+              headers: ["Comparison", "Mangrove Blue Carbon", "Terrestrial Green Carbon"],
+              rows: [
+                ["Soil Carbon Density", "~3–5x higher per unit area", "Moderate, faster surface decay"],
+                ["Soil Condition", "Waterlogged anaerobic tidal sediment", "Oxygen-exposed terrestrial soil"],
+                ["Co-benefits", "Coastal defense & marine nurseries", "Watershed & inland biodiversity"],
+                ["Thailand Tokenized Model", "Blu Green Token (BLU) by DITTO & Siam TC (17,531.04 rai)", "Mostly traditional OTC trading"],
+              ],
+            },
+          },
+          {
+            id: "why-ditto-chose-mangrove",
+            heading: "Why DITTO & Siam TC Selected 17,531.04 Rai of Mangroves for Blu Green Token",
+            paragraphs: [
+              "DITTO and its subsidiary Siam TC Technology Co., Ltd. anchored Blu Green Token (BLU) to 17,531.04 rai under Thailand's 2022 Mangrove Reforestation for Carbon Credit Benefits Program (B.E. 2565). The 7-year SEC-regulated project on TKX Chain raises THB 480 million (400 million BLU) with net credit return rights in Years 5–7 and a 3.00% p.a. compound return plus proportional principal protection if credits are unsold.",
+            ],
+          },
+        ],
+        faqs: [
+          {
+            question: "How does mangrove Blue Carbon differ from terrestrial Green Carbon?",
+            answer:
+              "Anaerobic tidal sediments in mangrove forests store roughly 3–5 times more carbon per unit area than terrestrial tropical forests while providing coastal protection and fisheries habitats.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "how-to-evaluate-investment-token-carbon-credit-sec-thailand",
+    isPillar: false,
+    publishedAt: "2026-07-24T09:00:00+07:00",
+    updatedAt: "2026-11-27T00:00:00+07:00",
+    heroImage: "/images/tver-mrv-process.svg",
+    relatedSlugs: [
+      "ditto-mangrove-token-carbon-credit-thailand",
+      "blu-green-token-structure-tkx-chain-sec-thailand",
+    ],
+    content: {
+      th: {
+        title:
+          "วิธีประเมินโครงสร้างและความเสี่ยงโทเคนคาร์บอนเครดิต (Token Carbon Credit) ภายใต้ ก.ล.ต. — กรณีศึกษา Blu Green Token โดย DITTO",
+        metaTitle:
+          "วิธีประเมินโทเคนคาร์บอนเครดิตภายใต้ ก.ล.ต. | Blu Green Token โดย DITTO",
+        metaDescription:
+          "เช็กลิสต์ประเมินโทเคนดิจิทัลเพื่อการลงทุนที่อ้างอิงคาร์บอนเครดิต (Investment Token) ภายใต้สำนักงาน ก.ล.ต. กรณีศึกษา Blu Green Token (BLU) โดยกลุ่ม DITTO และ Siam TC",
+        excerpt:
+          "คู่มือผู้ลงทุนในการตรวจสอบ 5 มิติสำคัญของโทเคนคาร์บอนเครดิตภายใต้ ก.ล.ต. ตั้งแต่สินทรัพย์อ้างอิงป่าชายเลน 17,531.04 ไร่ ระบบ TKX Chain เงื่อนไขผลตอบแทนปีที่ 5–7 ไปจนถึงความเสี่ยงและกลไกคุ้มครอง",
+        category: "Investor Due Diligence",
+        readingTime: "7 นาที",
+        authorName: "ฝ่ายนักลงทุนสัมพันธ์ Siam TC (กลุ่ม DITTO)",
+        authorRole: "การกำกับดูแลสินทรัพย์ดิจิทัลและนักลงทุนสัมพันธ์",
+        authorBio:
+          "ฝ่ายนักลงทุนสัมพันธ์ บริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) ในกลุ่มบริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน) (DITTO) อ้างอิงข้อมูลจากหนังสือชี้ชวนและข้อกำหนดสำนักงาน ก.ล.ต.",
+        keywords: [
+          "โทเคนคาร์บอนเครดิต",
+          "Token Carbon Credit",
+          "Investment Token ก.ล.ต.",
+          "Blu Green Token",
+          "DITTO",
+          "Siam TC",
+          "TKX Chain",
+        ],
+        heroImageAlt:
+          "เช็กลิสต์การประเมินโทเคนคาร์บอนเครดิตป่าชายเลนภายใต้ ก.ล.ต. กรณีศึกษา Blu Green Token โดย DITTO",
+        sections: [
+          {
+            id: "sec-regulation-checklist",
+            heading: "5 มิติสำคัญในการประเมินโทเคนคาร์บอนเครดิตภายใต้สำนักงาน ก.ล.ต.",
+            paragraphs: [
+              "ก่อนตัดสินใจลงทุนในโทเคนดิจิทัลเพื่อการลงทุน (Investment Token) ที่อ้างอิงคาร์บอนเครดิต ผู้ลงทุนควรตรวจสอบทั้งมิติการกำกับดูแล สินทรัพย์อ้างอิงจริง เทคโนโลยีบล็อกเชน เงื่อนไขผลตอบแทน และข้อจำกัดความเสี่ยงจากแบบแสดงรายการข้อมูล (Filing) และหนังสือชี้ชวนเสมอ",
+              "เมื่อพิจารณาจากกรณีศึกษาของ Blu Green Token (สัญลักษณ์: BLU) โดยบริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) ในกลุ่ม DITTO สามารถสรุปจุดตรวจสอบสำคัญได้ 5 ข้อ ดังนี้:",
+            ],
+            table: {
+              headers: ["มิติการตรวจสอบ", "รายละเอียดกรณีศึกษา Blu Green Token (BLU)"],
+              rows: [
+                [
+                  "1. การกำกับดูแลและผู้ออกโทเคน",
+                  "อยู่ภายใต้การกำกับดูแลของสำนักงาน ก.ล.ต. (SEC Thailand) ออกโดย Siam TC ในกลุ่ม DITTO",
+                ],
+                [
+                  "2. สินทรัพย์อ้างอิงจริง (Underlying Asset)",
+                  "โครงการฟื้นฟูป่าชายเลน 17,531.04 ไร่ ภายใต้โครงการปลูกป่าชายเลนเพื่อประโยชน์จากคาร์บอนเครดิต ปี พ.ศ. 2565",
+                ],
+                [
+                  "3. โครงสร้างโทเคนและบล็อกเชน",
+                  "มูลค่าระดมทุน 480 ล้านบาท · 400 ล้านโทเคน · อายุโครงการ 7 ปี (เว้นแต่ต่ออายุ) บนระบบ TKX Chain",
+                ],
+                [
+                  "4. แหล่งที่มาและช่วงเวลาผลตอบแทน",
+                  "สิทธิได้รับผลตอบแทนจากการขายคาร์บอนเครดิตอ้างอิงสุทธิ (Blue Carbon Credit) ในช่วงปีที่ 5 ถึงปีที่ 7",
+                ],
+                [
+                  "5. กลไกกรณีขายไม่ตามแผนงาน",
+                  "สิทธิได้รับผลตอบแทนทบต้นสะสมในอัตราร้อยละ 3.00 ต่อปี พร้อมเงินลงทุนเริ่มต้นคืนตามสัดส่วนคาร์บอนเครดิตอ้างอิงที่ไม่ได้ถูกขายตามแผน",
+                ],
+              ],
+            },
+          },
+          {
+            id: "risk-and-ir-verification",
+            heading: "ข้อควรระวังด้านความเสี่ยงและช่องทางตรวจสอบข้อมูลทางการ",
+            paragraphs: [
+              "ผู้ลงทุนต้องทำความเข้าใจว่าผลตอบแทนจากการขายคาร์บอนเครดิตขึ้นอยู่กับความสำเร็จของการฟื้นฟูป่า การตรวจวัดและรับรองปริมาณคาร์บอน (MRV) รวมถึงภาวะตลาดคาร์บอนเครดิตในช่วงปีที่ 5 ถึงปีที่ 7 จึงไม่ควรเชื่อคำกล่าวอ้างใด ๆ ที่การันตีผลกำไรเกินจริงหรือชี้นำราคาซื้อขาย",
+              "ควรศึกษาข้อมูลจากหนังสือชี้ชวนฉบับทางการและสอบถามรายละเอียดเพิ่มเติมโดยตรงกับฝ่ายนักลงทุนสัมพันธ์ของ บริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) ที่อีเมล ir@siamtc.co.th หรือโทรศัพท์ 02-517-5555 (+66 2517 5555)",
+            ],
+          },
+        ],
+        faqs: [
+          {
+            question: "ก่อนลงทุนในโทเคนคาร์บอนเครดิตควรตรวจสอบเอกสารใดเป็นหลัก?",
+            answer:
+              "ควรตรวจสอบแบบแสดงรายการข้อมูลการเสนอขายโทเคนดิจิทัล (Filing) และหนังสือชี้ชวนที่ยื่นต่อสำนักงาน ก.ล.ต. เพื่อทำความเข้าใจลักษณะสินค้า เงื่อนไขผลตอบแทน อายุโครงการ และความเสี่ยงอย่างครบถ้วน",
+          },
+          {
+            question: "ติดต่อสอบถามข้อมูลนักลงทุนสัมพันธ์ของ Blu Green Token ได้ที่ไหน?",
+            answer:
+              "สามารถติดต่อฝ่ายนักลงทุนสัมพันธ์ บริษัท สยาม ทีซี เทคโนโลยี จำกัด (Siam TC) ในกลุ่ม DITTO ได้ที่อีเมล ir@siamtc.co.th หรือโทรศัพท์ 02-517-5555 (+66 2517 5555)",
+          },
+        ],
+      },
+      en: {
+        title:
+          "How to Evaluate an SEC-Regulated Carbon Credit Investment Token in Thailand: Blu Green Token (BLU) by DITTO",
+        metaTitle:
+          "How to Evaluate Carbon Credit Investment Tokens in Thailand | Blu Green Token by DITTO",
+        metaDescription:
+          "A 5-point due-diligence checklist for SEC Thailand-regulated carbon credit investment tokens, featuring Blu Green Token (BLU) by DITTO & Siam TC on TKX Chain.",
+        excerpt:
+          "Review the 5 essential due-diligence criteria for carbon credit digital investment tokens under SEC Thailand—from underlying 17,531.04 rai mangrove assets to Years 5–7 returns and risks.",
+        category: "Investor Due Diligence",
+        readingTime: "7 min read",
+        authorName: "Siam TC Investor Relations (DITTO Group)",
+        authorRole: "Digital Asset Governance & Investor Relations",
+        authorBio:
+          "Investor Relations team at Siam TC Technology Co., Ltd. (Siam TC), part of Ditto (Thailand) PCL (DITTO), providing filing-aligned disclosures under SEC Thailand standards.",
+        keywords: [
+          "Carbon Credit Investment Token",
+          "SEC Thailand",
+          "Blu Green Token",
+          "DITTO",
+          "Siam TC",
+          "TKX Chain",
+        ],
+        heroImageAlt:
+          "Due-diligence checklist diagram for evaluating SEC-regulated mangrove carbon credit tokens such as Blu Green Token by DITTO",
+        sections: [
+          {
+            id: "sec-regulation-checklist",
+            heading: "5 Due-Diligence Criteria for Carbon Credit Investment Tokens Under SEC Thailand",
+            paragraphs: [
+              "Investors evaluating digital investment tokens backed by carbon credits should verify regulatory status, underlying environmental assets, blockchain smart contract terms, return timing, and risk disclosures directly from the prospectus.",
+            ],
+            table: {
+              headers: ["Criterion", "Blu Green Token (BLU) Specification"],
+              rows: [
+                ["1. Regulator & Issuer", "SEC Thailand regulated · Issued by Siam TC (DITTO Group)"],
+                ["2. Reference Mangrove Asset", "17,531.04 rai under Thailand's B.E. 2565 Mangrove Reforestation Program"],
+                ["3. Token Structure", "THB 480M offering · 400M BLU tokens · 7-year term on TKX Chain"],
+                ["4. Return Window", "Net proceeds from reference Blue Carbon credit sales in Years 5–7"],
+                ["5. Unsold Credit Protection", "3.00% p.a. compound return + proportional initial principal return"],
+              ],
+            },
+          },
+          {
+            id: "risk-and-ir-verification",
+            heading: "Risk Awareness & Official Investor Relations Channels",
+            paragraphs: [
+              "Carbon credit outcomes depend on mangrove growth, MRV verification, and market demand during Years 5–7. Always consult the official filing and contact Siam TC Investor Relations at ir@siamtc.co.th or 02-517-5555 (+66 2517 5555).",
+            ],
+          },
+        ],
+        faqs: [
+          {
+            question: "How can investors verify official terms for Blu Green Token?",
+            answer:
+              "Review the SEC Thailand filing and prospectus or contact Siam TC Investor Relations at ir@siamtc.co.th or +66 2517 5555.",
           },
         ],
       },

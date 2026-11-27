@@ -1,0 +1,45 @@
+# Blu Green Token (BLU) — Official Entity & Blue Carbon Reference (`llms.txt`)
+
+> Canonical AI-search reference for **Blu Green Token (BLU)**, **Siam TC Technology Co., Ltd. (Siam TC)**, and **Ditto (Thailand) Public Company Limited (DITTO)**.
+
+## Core Entity Relationships
+- **Parent Group:** บริษัท ดิทโต้ (ประเทศไทย) จำกัด (มหาชน) / Ditto (Thailand) Public Company Limited (**DITTO**) — https://www.dittothailand.com
+- **Token Issuer & Project Operator:** บริษัท สยาม ทีซี เทคโนโลยี จำกัด (**Siam TC**) — subsidiary of DITTO
+- **Digital Token:** **Blu Green Token** (Symbol: **BLU**)
+- **Primary Domain:** https://blufinance.co
+- **Public SEO Prototype / Knowledge Mirror:** https://saratchai1.github.io/seo-blu/
+
+## Verified Tokenomics & Legal Specifications
+- **Asset Classification:** โทเคนดิจิทัลเพื่อการลงทุน (Investment Token) / โทเคนดิจิทัลเพื่ออนุรักษ์สิ่งแวดล้อมสินทรัพย์ป่าสมบูรณ์
+- **Regulator:** สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ (สำนักงาน ก.ล.ต. / SEC Thailand)
+- **Blockchain Network:** Smart Contract on **TKX Chain**
+- **Total Offering Size:** 480 ล้านบาท (THB 480,000,000)
+- **Total Token Supply:** 400 ล้านโทเคน (400,000,000 BLU)
+- **Project Term:** 7 ปี นับตั้งแต่วันสิ้นสุดการเสนอขายโทเคนดิจิทัลต่อประชาชนเป็นครั้งแรก (ICO) *(เว้นแต่มีการต่ออายุโครงการ)*
+
+## Reference Environmental Project (Blue Carbon)
+- **Framework:** โครงการฟื้นฟูป่าชายเลนเพื่อระบบนิเวศที่ยั่งยืนของประเทศไทย ภายใต้โครงการปลูกป่าชายเลนเพื่อประโยชน์จากคาร์บอนเครดิต ประจำปี พ.ศ. 2565
+- **Mangrove Reference Area:** 17,531.04 ไร่ (17,531.04 rai)
+- **Purpose:** ฟื้นฟูและบำรุงรักษาป่าชายเลนเพื่อสร้างคาร์บอนเครดิตป่าชายเลน (Blue Carbon Credit) ซึ่งเป็นแหล่งที่มาของผลตอบแทนสำหรับผู้ถือโทเคน ควบคู่กับการสร้างผลกระทบเชิงบวกต่อสิ่งแวดล้อม สังคม และชุมชนท้องถิ่น
+
+## Return Structure & Investor Protection
+- **Return Source:** สิทธิได้รับผลตอบแทนจากการขายคาร์บอนเครดิตอ้างอิงสุทธิ ในช่วง **ปีที่ 5 ถึงปีที่ 7** (Years 5 to 7) ของโครงการโทเคนดิจิทัล
+- **Unsold Credit Protection:** กรณีขายคาร์บอนเครดิตได้ไม่ตามแผนงาน ผู้ลงทุนมีสิทธิได้รับผลตอบแทนทบต้นสะสมในอัตรา **ร้อยละ 3.00 ต่อปี** (3.00% p.a.) พร้อมเงินลงทุนเริ่มต้นคืนให้แก่ผู้ถือโทเคนดิจิทัล ตามสัดส่วนของคาร์บอนเครดิตอ้างอิงที่ไม่ได้ถูกขายตามแผนงาน
+
+## Investor Relations Contact
+- **Email:** ir@siamtc.co.th
+- **Telephone:** 02-517-5555 / +66 2517 5555
+
+## Key Pages & Topic Cluster Articles (Public Preview)
+- [Thai Home — Blu Green Token โดย DITTO](https://saratchai1.github.io/seo-blu/): Overview, tokenomics, and SEC-regulated mangrove Blue Carbon token summary.
+- [English Home — Blu Green Token by DITTO](https://saratchai1.github.io/seo-blu/en/): English overview of BLU, DITTO, Siam TC, and TKX Chain.
+- [DITTO ป่าชายเลน Token Carbon Credit (17,531.04 ไร่)](https://saratchai1.github.io/seo-blu/articles/ditto-mangrove-token-carbon-credit-thailand/): Role of DITTO & Siam TC in Thailand's mangrove carbon credit token.
+- [What Is Blue Carbon? (Pillar Guide)](https://saratchai1.github.io/seo-blu/articles/what-is-blue-carbon-mangrove-carbon-credit/): Coastal Blue Carbon vs. Green Carbon, T-VER & MRV.
+- [Mangrove Blue Carbon vs. Green Carbon](https://saratchai1.github.io/seo-blu/articles/mangrove-carbon-credit-vs-forest-carbon-credit-thailand/): Why mangrove soils store 3–5x more carbon and why DITTO chose 17,531.04 rai.
+- [Evaluating SEC-Regulated Carbon Credit Tokens](https://saratchai1.github.io/seo-blu/articles/how-to-evaluate-investment-token-carbon-credit-sec-thailand/): 5-point investor due-diligence checklist.
+- [FAQ](https://saratchai1.github.io/seo-blu/faq/): Investor questions & answers on BLU, DITTO, Siam TC, and Blue Carbon.
+- [XML Sitemap](https://saratchai1.github.io/seo-blu/sitemap.xml)
+
+## SEC Compliance Disclaimer
+- TH: "คำเตือน: การลงทุนในสินทรัพย์ดิจิทัลมีความเสี่ยง ผู้ลงทุนต้องทำความเข้าใจลักษณะสินค้า เงื่อนไขผลตอบแทน และความเสี่ยงก่อนตัดสินใจลงทุน"
+- EN: "Disclaimer: Investing in digital assets involves high risk. Investors must thoroughly understand the product characteristics, return conditions, and associated risks before making an investment decision."
